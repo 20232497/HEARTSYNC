@@ -308,7 +308,7 @@ Pony 계열(Run七八造와 두 LoRA)은 **수익 모델 서비스 안에서 돌
 | 모델 | 그림 판매 | 앱 안 생성 | 비고 |
 |---|---|---|---|
 | Run七八造 v2 · Add More Details | O | Pony 라이선스상 허가 필요 | 남성향 일상(이 화풍) |
-| KoreanAI | O | Pony 허가 필요 + Civitai 표시에 다른 서비스 대여(Rent) 없음 | 남성향 일상(이 화풍) — 뺀 시험을 먼저 함(2026-11-27 사용자 결정) |
+| KoreanAI | O | Pony 허가 필요 + Civitai 표시에 다른 서비스 대여(Rent) 없음 | 남성향 일상(이 화풍) — 뺀 시험을 먼저 함(2026-11-27 사용자 결정). 일상 남성 프로필은 0.6으로 다시 씀(2026-11-30 사용자 결정, `archive/style-works/model-licences.md`) |
 | YabaL Mix | **X** | X | 바꿔야 할 대상(이 화풍의 `noHumans`) |
 | Hassaku XL | O | O | Illustrious 계열(비공개 병합 수익화 금지) |
 | WAI · semILust | O | X | |
